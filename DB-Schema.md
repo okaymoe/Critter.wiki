@@ -21,10 +21,8 @@
 | Column Name   | Data Type     | detail |
 | ------------- |:-------------:| -----: |
 | id           | integer       | PK, Not Null |
-| userId1      | integer      |   Not Null  |
-| userId2      | integer      |   Not Null  |
-| createdAt    | timestamp      |   Not Null  |
-| updatedAt    | timestamp      |   Not Null  |
+| follower_id      | integer      |   Not Null  |
+| followed_id      | integer      |   Not Null  |
 
 ## Creets
 | Column Name   | Data Type     | detail |
