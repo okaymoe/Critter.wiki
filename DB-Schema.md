@@ -12,7 +12,7 @@
 | hashed_password    | VARCHAR      |   Not Null  |
 | birthday    | VARCHAR      |   |
 | location    | VARCHAR      |   |
-| usersince    | timestamp      |   |
+| joined    | timestamp      |   |
 | createdAt    | timestamp      |   Not Null  |
 | updatedAt    | timestamp      |   Not Null  |
 
