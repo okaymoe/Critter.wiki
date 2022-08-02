@@ -10,6 +10,9 @@
 | profileImg    | VARCHAR    |    |
 | email      | VARCHAR      |   Unique, Not Null  |
 | hashed_password    | VARCHAR      |   Not Null  |
+| birthday    | VARCHAR      |   |
+| location    | VARCHAR      |   |
+| usersince    | timestamp      |   |
 | createdAt    | timestamp      |   Not Null  |
 | updatedAt    | timestamp      |   Not Null  |
 
