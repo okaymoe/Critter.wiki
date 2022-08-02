@@ -6,3 +6,17 @@
 
 ## Comments
 * Users can leave a comment on a creet. If the user was the creator of the comment, they can edit and delete their comment.
+
+## Bonus
+
+### Likes
+* Users can like user's and their own creets.
+
+### Follows
+* Users can follow each other.
+
+### Messaging 
+* Users can message each other if they mutually follow one another.
+
+### Gifs on Creets and Comments
+* Users can add a gif to their creets and comments.
