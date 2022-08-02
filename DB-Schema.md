@@ -1,4 +1,4 @@
-![dbschema](https://user-images.githubusercontent.com/97005259/182256780-70c047ea-8fdb-4e53-aa88-b9b8e724b25c.png)
+![Critter](https://user-images.githubusercontent.com/97005259/182438137-f54473d6-3b44-41b0-b1d8-109e96abdc45.png)
 
 ## Users
 | Column Name   | Data Type     | detail |
